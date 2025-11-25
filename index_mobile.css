@@ -1,4 +1,3 @@
-/* База для мобильной страницы */
 html, body {
     margin: 0;
     padding: 0;
@@ -8,9 +7,8 @@ html, body {
     background: #f0f0f0;
 }
 
-/* Контейнер, чтобы всё было по центру и не растягивалось широко */
 .full {
-    max-width: 480px;          /* типичная ширина телефона */
+    max-width: 480px;
     margin: 0 auto;
     min-height: 100vh;
     background: #ffffff;
@@ -18,14 +16,12 @@ html, body {
     flex-direction: column;
 }
 
-/* Картинки под ширину контейнера */
 img {
     max-width: 100%;
     height: auto;
     display: block;
 }
 
-/* --------- HEADER / FOOTER --------- */
 
 header,
 footer {
@@ -35,12 +31,10 @@ footer {
     box-sizing: border-box;
 }
 
-/* В мобильной версии шапка и подвал просто одним текстовым блоком */
 header .right-side,
 header .left-side,
 footer .right-side,
 footer .left-side {
-    /* показываем всё один за другим */
     margin-bottom: 8px;
 }
 
@@ -49,14 +43,12 @@ footer .left-side:last-child {
     margin-bottom: 0;
 }
 
-/* --------- СЕРЕДИНА (всё в одну колонку) --------- */
 
 .middle-full {
     padding: 16px;
     box-sizing: border-box;
 }
 
-/* левая и правая части теперь идут друг за другом */
 .middle-left,
 .middle-right {
     width: 100%;
@@ -64,7 +56,6 @@ footer .left-side:last-child {
     margin-bottom: 16px;
 }
 
-/* внутри .middle-left всё тоже по вертикали */
 
 .middle-left-left {
     background: mediumpurple;
@@ -74,14 +65,12 @@ footer .left-side:last-child {
     text-align: center;
 }
 
-/* белые разделители превращаем в тонкие полоски */
 .white-thing {
     height: 8px;
     background: #ffffff;
     margin: 8px 0;
 }
 
-/* блок со списком */
 .middle-left-right {
     background: mediumpurple;
     padding: 10px;
@@ -99,14 +88,10 @@ footer .left-side:last-child {
     list-style-type: circle;
 }
 
-/* map в мобильной версии роли почти не играет */
 .middle-left > map {
     display: none;
 }
 
-/* --------- ПРАВАЯ ЧАСТЬ --------- */
-
-/* верхний правый блок */
 .middle-top-right {
     background: salmon;
     padding: 12px;
@@ -116,12 +101,10 @@ footer .left-side:last-child {
     margin-bottom: 12px;
 }
 
-/* нижний блок: список + меню, тоже просто вниз друг за другом */
 .right-middle {
     box-sizing: border-box;
 }
 
-/* блок со списком */
 .middle-right-side {
     background: darkseagreen;
     padding: 10px;
@@ -129,22 +112,18 @@ footer .left-side:last-child {
     margin-bottom: 12px;
 }
 
-/* внутри first middle-right-side — список */
 .middle-right-side ol {
     padding-left: 20px;
 }
 
-/* белая полоска между списком и меню почти не нужна, но оставим как тонкий отступ */
 .right-middle-white {
     height: 8px;
     background: #ffffff;
     margin-bottom: 12px;
 }
 
-/* --------- МЕНЮ --------- */
 
 .menu {
-    /* вертикальный список кнопок */
     padding: 10px;
     box-sizing: border-box;
 }
@@ -173,7 +152,6 @@ footer .left-side:last-child {
     color: #ffffff;
 }
 
-/* Небольшая “страховка” для очень маленьких экранов */
 @media (max-width: 360px) {
     .full {
         max-width: 100%;
